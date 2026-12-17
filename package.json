@@ -1,0 +1,9 @@
+{
+  "name": "affine-cipher-learning-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Aplikasi pembelajaran Affine Cipher berbasis web.",
+  "scripts": {
+    "test": "node --test"
+  }
+}
